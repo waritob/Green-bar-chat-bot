@@ -1,0 +1,15 @@
+{
+  "name": "paikinmai-fb-bot",
+  "version": "1.0.0",
+  "description": "Facebook Messenger auto-reply bot for paikinmai page, powered by Claude API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "@anthropic-ai/sdk": "^0.32.1",
+    "dotenv": "^16.4.5"
+  }
+}
