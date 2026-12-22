@@ -1,0 +1,10 @@
+{
+  "profile": "balllao90",
+  "platforms": ["youtube", "facebook"],
+  "title": "ชื่อคลิปไม่เกิน 100 ตัวอักษร",
+  "description": "คำบรรยายคลิป",
+  "hashtags": ["#บอลเล่า90", "#ฟุตบอล", "#Shorts"],
+  "tags": ["บอลเล่า90", "ฟุตบอล"],
+  "ai_generated": true,
+  "youtube_privacy": "private"
+}

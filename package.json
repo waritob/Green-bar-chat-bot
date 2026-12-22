@@ -5,7 +5,8 @@
   "main": "server.js",
   "type": "module",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "balllao90": "node --use-env-proxy balllao90/post.js"
   },
   "dependencies": {
     "express": "^4.19.2",

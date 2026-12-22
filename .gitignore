@@ -1,0 +1,4 @@
+node_modules/
+.env
+chat_history.json
+balllao90/clips/**/*.mp4
